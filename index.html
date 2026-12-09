@@ -9,6 +9,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:title" content="HANDRAIL® — Premium Streetwear" />
 <meta property="og:description" content="Ten real pieces on one rail. Heavyweight fleece, oversized cuts, $199 flat. FW26 New Collection live now." />
+<meta property="og:url" content="https://salmankhanllc.github.io/handrail-store/">
+<meta property="og:image" content="https://salmankhanllc.github.io/handrail-store/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HANDRAIL® — Premium Streetwear">
+<meta name="twitter:description" content="Ten real pieces on one rail. Heavyweight fleece, oversized cuts, $199 flat. FW26 New Collection live now.">
+<meta name="twitter:image" content="https://salmankhanllc.github.io/handrail-store/og-image.jpg">
+
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0d0d'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='900' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
 <title>HANDRAIL® — Premium Streetwear</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -17,8 +24,8 @@
 <style>
   :root{
     --dark:#101010; --dark-2:#171717; --cream:#F3EFE7; --cream-dim:rgba(243,239,231,.62);
-    --cream-line:rgba(243,239,231,.16); --acc:#E85C1F;
-    --ink:#141414; --ink-soft:#3f3b34; --muted:#8A8378; --line:#E2DBC9; --panel:#FFFFFF;
+    --cream-line:rgba(243,239,231,.16); --acc:#E85C1F; --acc-deep:#B74918;
+    --ink:#141414; --ink-soft:#3f3b34; --muted:#706A61; --line:#E2DBC9; --panel:#FFFFFF;
     --shadow-soft:0 18px 44px rgba(16,16,16,.10);
   }
   *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
@@ -132,7 +139,7 @@
   .sec-head h2{font-family:"Anton","Archivo",sans-serif; font-weight:400; font-size:clamp(36px,5vw,60px); letter-spacing:.01em; margin:0; line-height:.96; text-transform:uppercase;}
   .sec-head p{color:var(--muted); font-size:14px; margin:8px 0 0; max-width:480px; line-height:1.6;}
   .sec-tag{font-size:11px; font-weight:800; letter-spacing:.32em; color:var(--muted); margin-bottom:14px;}
-  .sec-tag b{color:var(--acc); font-weight:800;}
+  .sec-tag b{color:var(--acc-deep); font-weight:800;}
   .filterbar{display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:-4px 0 30px;}
   .filterbar .flabel{font-size:11px; font-weight:800; letter-spacing:.22em; color:var(--muted); margin-right:4px;}
   .chip{border:1px solid #CFC8B4; background:transparent; border-radius:999px; padding:10px 18px; font-size:13px; font-weight:700; min-height:42px; transition:.25s; color:var(--ink-soft);}
@@ -499,6 +506,8 @@
 .apx-fbtn:hover{border-color:var(--apx-acc)}
 .apx-fbtn.is-on{background:var(--apx-btn);color:var(--apx-btnink);border-color:var(--apx-btn)}
 .apx-card[hidden]{display:none}
+
+.runway .sec-tag b{color:var(--acc)}
 </style>
 <section class="apx" id="partner-picks" style="--apx-bg:#101010;--apx-card:#1B1B1B;--apx-ink:#EFEAD9;--apx-mut:#CFC8B4;--apx-acc:#F06E31;--apx-line:#2C2C2C;--apx-btn:#F06E31;--apx-btnink:#101010;--apx-head:"Anton","Archivo",sans-serif;--apx-body:"Archivo",system-ui,sans-serif">
 <div class="apx-in">
@@ -783,7 +792,8 @@ var AFFILIATE_ID = "";
   <div class="foot-bottom">
     <span>© 2026 HANDRAIL® — Premium Streetwear. All rights reserved.</span>
     <span>Secure checkout · Carbon-neutral delivery · Designed in the atelier</span>
-  </div>
+  <span><a href="privacy.html" style="color:inherit;text-decoration:underline">Privacy</a> · <a href="terms.html" style="color:inherit;text-decoration:underline">Terms</a></span>
+</div>
   <div class="foot-mega" aria-hidden="true">HANDRAIL®</div>
 </footer>
 
@@ -972,7 +982,7 @@ var AFFILIATE_ID = "";
     b.dataset.id = p.id;
     b.innerHTML =
       '<span class="hook" aria-hidden="true"></span>' +
-      '<span class="ph ph-side"><img src="' + p.side + '" alt="" loading="lazy" /></span>' +
+      '<span class="ph ph-side"><img src="' + p.side + '" alt="' + p.name + ' — side view" loading="lazy" /></span>' +
       '<span class="ph ph-front"><img src="' + p.front + '" alt="' + p.name + ' \u2014 real photograph, front view on clean white" style="object-position:' + p.pos + '" loading="lazy" /></span>' +
       '<span class="tag">$199</span>';
     b.addEventListener("mouseenter", function(){ setHoverInfo(p); });
@@ -1070,7 +1080,7 @@ var AFFILIATE_ID = "";
     var look = document.createElement("button");
     look.className = "look"; look.type = "button";
     look.setAttribute("aria-label", "Open look " + (i+1) + ": " + p.name);
-    look.innerHTML = '<span class="limg"><img src="' + p.front + '" alt="" style="object-position:' + p.pos + '" loading="lazy" /></span><span>LOOK ' + String(i+1).padStart(2,"0") + '</span><b>' + p.colorName + '</b>';
+    look.innerHTML = '<span class="limg"><img src="' + p.front + '" alt="' + p.name + '" style="object-position:' + p.pos + '" loading="lazy" /></span><span>LOOK ' + String(i+1).padStart(2,"0") + '</span><b>' + p.colorName + '</b>';
     look.addEventListener("click", function(){ openDetail(p); });
     strip.appendChild(look);
   });
@@ -1220,7 +1230,7 @@ var AFFILIATE_ID = "";
       var row = document.createElement("div");
       row.className = "citem";
       row.innerHTML =
-        '<div class="cthumb"><img src="' + p.front + '" alt="" style="object-position:' + p.pos + '" /></div>' +
+        '<div class="cthumb"><img src="' + p.front + '" alt="' + p.name + '" style="object-position:' + p.pos + '" /></div>' +
         '<div class="cmeta"><b>' + p.name + '</b><span>' + p.colorName + ' · Size ' + item.size + '</span>' +
         '<div class="qty"><button data-a="dec" aria-label="Decrease quantity">−</button><b>' + item.qty + '</b><button data-a="inc" aria-label="Increase quantity">+</button></div></div>' +
         '<div class="cright"><div class="cprice">' + money(PRICE * item.qty) + '</div><button class="rm" data-a="rm">Remove</button></div>';
@@ -1273,6 +1283,7 @@ var AFFILIATE_ID = "";
   }
 
   angFront.src = PRODUCTS[0].front; angSide.src = PRODUCTS[0].side; angBack.src = PRODUCTS[0].back;
+  angFront.alt = PRODUCTS[0].name + " \u2014 real photograph, front view on clean white"; angSide.alt = PRODUCTS[0].name + " \u2014 real photograph, side view"; angBack.alt = PRODUCTS[0].name + " \u2014 real photograph, back view on clean white";
   renderCart();
 })();
 </script>
