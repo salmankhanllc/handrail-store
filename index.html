@@ -400,7 +400,7 @@
       </div>
       <div class="hero-note">
         Crafted in heavyweight fleece.<br />Cut oversized. Made to last.
-        <br /><a href="#collection">Shop the Collection -&gt;</a>
+        <br /><a href="#collection">Shop the Collection →</a>
       </div>
     </div>
     <div class="progress" aria-hidden="true"><i id="progressFill"></i></div>
@@ -430,7 +430,7 @@
       <button class="chip" type="button" data-filter="grey">Grey</button>
     </div>
     <div class="grid" id="gridEl"></div>
-    <div class="noresults" id="noResults">Nothing on the rail matches that search. Try “sage”, “cream” or “mustard”.</div>
+    <div class="noresults" id="noResults">Nothing on the rail matches that search. Try “grey”, “beige” or “mustard”.</div>
   </section>
 
   <!-- ============ RUNWAY ============ -->
@@ -830,7 +830,7 @@
       pc.style.display = (!activeQuery || hay.indexOf(activeQuery) !== -1) ? "" : "none";
     });
     noResults.style.display = visible ? "none" : "block";
-    if(!visible && activeFilter !== "all"){ noResults.textContent = "No pieces in this colour right now — try All, or search “sage”, “cream” or “mustard”."; }
+    if(!visible && activeFilter !== "all"){ noResults.textContent = "No pieces in this colour right now — try All, or search “grey”, “beige” or “mustard”."; }
     updateProgress();
   }
   document.getElementById("searchInput").addEventListener("input", function(e){
@@ -899,7 +899,7 @@
     angleRow.querySelectorAll(".angle").forEach(function(f, i){ f.classList.toggle("main", i === 0); });
     document.getElementById("detailName").textContent = p.name;
     document.getElementById("dividerName").textContent = p.name;
-    document.getElementById("detailCat").textContent = p.fabric.toUpperCase() + " \u2014 " + p.colorName.toUpperCase();
+    document.getElementById("detailCat").textContent = p.fabric.toUpperCase();
     document.getElementById("detailDesc").textContent = p.desc;
     document.getElementById("specFabric").textContent = "480 GSM heavyweight fleece, 100% cotton face \u2014 " + p.colorName;
     document.getElementById("specColour").textContent = p.colorName;
@@ -932,10 +932,7 @@
   });
 
   /* ---------- Cart ---------- */
-  var cart = [
-    {id:3, size:"M", qty:1},
-    {id:1, size:"L", qty:1}
-  ];
+  var cart = [];
   var drawer = document.getElementById("cartDrawer");
   var scrim = document.getElementById("scrim");
   var bagCount = document.getElementById("bagCount");
